@@ -47,7 +47,7 @@ python -m http.server 8000
 
 - 本ツールは非公式のファンメイドツールです。任天堂株式会社とは関係ありません。
 - 「スプラトゥーン」および作中のブキ・ステージ等の名称・画像の権利は任天堂株式会社に帰属します。
-- メインの射程の数値は [スプラトゥーン3 wiki（wikiwiki.jp/splatoon3mix）のブキ射程一覧表](https://wikiwiki.jp/splatoon3mix/%E3%83%96%E3%82%AD/%E3%83%96%E3%82%AD%E6%80%A7%E8%83%BD)（ver.10.1.0 時点）を参考にしています。サブ・スペシャルの範囲は目安です。
+- メインの射程の数値は [スプラトゥーン3 wiki（wikiwiki.jp/splatoon3mix）のブキ射程一覧表](https://wikiwiki.jp/splatoon3mix/%E3%83%96%E3%82%AD/%E3%83%96%E3%82%AD%E6%80%A7%E8%83%BD)（ver.10.1.0 時点）を参考にしています。サブ・スペシャルの範囲は同 wiki の各サブ・スペシャルのページの値です（範囲を円で表せないスプラッシュシールド・メガホンレーザー5.1ch・スミナガシートは円なし）。
 - 図面画像: [Sunfish(まんぼう)](https://note.com/sunfish3) 作（[配布元](https://note.com/sunfish3/n/nc3424446269f)）。[クリエイティブ・コモンズ 表示 4.0 国際 ライセンス（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)のもとで利用しています。公開用に縮小し、webp 形式に変換しています。
 
 ## ライセンス
