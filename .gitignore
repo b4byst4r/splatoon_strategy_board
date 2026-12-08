@@ -1,0 +1,9 @@
+# 図面集の元 zip（大きいので公開しない。tools/build_assets.py で webp にして images/map/<ルール>/ に置く）
+images/map/*.zip
+
+# OS / エディタ
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+__pycache__/

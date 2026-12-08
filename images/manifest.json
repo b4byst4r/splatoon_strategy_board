@@ -1,0 +1,1155 @@
+{
+ "version": 1,
+ "icons": {
+  "main": [
+   "main_weapon/14式竹筒銃・甲.png",
+   "main_weapon/24式張替傘・甲.png",
+   "main_weapon/4Kスコープ.png",
+   "main_weapon/52ガロン.png",
+   "main_weapon/96ガロン.png",
+   "main_weapon/H3リールガン.png",
+   "main_weapon/L3リールガン.png",
+   "main_weapon/LACT-450.png",
+   "main_weapon/N-ZAP85.png",
+   "main_weapon/R-PEN／5H.png",
+   "main_weapon/Rブラスターエリート.png",
+   "main_weapon/S-BLAST92.png",
+   "main_weapon/わかばシューター.png",
+   "main_weapon/イグザミナー.png",
+   "main_weapon/エクスプロッシャー.png",
+   "main_weapon/オーバーフロッシャー.png",
+   "main_weapon/カーボンローラー.png",
+   "main_weapon/ガエンFF.png.webp",
+   "main_weapon/キャンピングシェルター.png",
+   "main_weapon/クアッドホッパーブラック.png",
+   "main_weapon/クラッシュブラスター.png",
+   "main_weapon/クーゲルシュライバー.png",
+   "main_weapon/ケルビン525.png",
+   "main_weapon/シャープマーカー.png",
+   "main_weapon/ジェットスイーパー.png",
+   "main_weapon/ジムワイパー.png",
+   "main_weapon/スクイックリンα.png",
+   "main_weapon/スクリュースロッシャー.png",
+   "main_weapon/スパイガジェット.png",
+   "main_weapon/スパッタリー.png",
+   "main_weapon/スプラシューター.png",
+   "main_weapon/スプラスコープ.png",
+   "main_weapon/スプラスピナー.png",
+   "main_weapon/スプラチャージャー.png",
+   "main_weapon/スプラマニューバー.png",
+   "main_weapon/スプラローラー.png",
+   "main_weapon/スペースシューター.png",
+   "main_weapon/ソイチューバー.png",
+   "main_weapon/ダイナモローラー.png",
+   "main_weapon/デュアルスイーパー.png",
+   "main_weapon/デンタルワイパーミント.png.webp",
+   "main_weapon/トライストリンガー.png",
+   "main_weapon/ドライブワイパー.png",
+   "main_weapon/ノヴァブラスター.png",
+   "main_weapon/ノーチラス47.png",
+   "main_weapon/ハイドラント.png",
+   "main_weapon/バケットスロッシャー.png",
+   "main_weapon/バレルスピナー.png",
+   "main_weapon/パブロ.png",
+   "main_weapon/パラシェルター.png",
+   "main_weapon/ヒッセン.png",
+   "main_weapon/フィンセント.png",
+   "main_weapon/フルイドV.png.webp",
+   "main_weapon/プライムシューター.png",
+   "main_weapon/プロモデラーMG.png",
+   "main_weapon/ホクサイ.png",
+   "main_weapon/ホットブラスター.png",
+   "main_weapon/ボトルガイザー.png",
+   "main_weapon/ボールドマーカー.png",
+   "main_weapon/モップリン.png",
+   "main_weapon/ラピッドブラスター.png",
+   "main_weapon/リッター4K.png",
+   "main_weapon/ロングブラスター.png",
+   "main_weapon/ワイドローラー.png",
+   "main_weapon/ヴァリアブルローラー.png"
+  ],
+  "sub": [
+   "sub_weapon/カーリングボム.webp",
+   "sub_weapon/キューバンボム.webp",
+   "sub_weapon/クイックボム.webp",
+   "sub_weapon/ジャンプビーコン.webp",
+   "sub_weapon/スプラッシュシールド.webp",
+   "sub_weapon/スプラッシュボム.webp",
+   "sub_weapon/スプリンクラー.webp",
+   "sub_weapon/タンサンボム.webp",
+   "sub_weapon/トラップ.webp",
+   "sub_weapon/トーピード.webp",
+   "sub_weapon/ポイズンミスト.webp",
+   "sub_weapon/ポイントセンサー.webp",
+   "sub_weapon/ラインマーカー.webp",
+   "sub_weapon/ロボットボム.webp"
+  ],
+  "sp": [
+   "special_weapon/アメフラシ.webp",
+   "special_weapon/ウルトラショット.webp",
+   "special_weapon/ウルトラチャクチ.webp",
+   "special_weapon/ウルトラハンコ.webp",
+   "special_weapon/エナジースタンド.webp",
+   "special_weapon/カニタンク.webp",
+   "special_weapon/キューインキ.webp",
+   "special_weapon/グレートバリア.webp",
+   "special_weapon/サメライド.webp",
+   "special_weapon/ショクワンダー.webp",
+   "special_weapon/ジェットパック.webp",
+   "special_weapon/スミナガシート.webp",
+   "special_weapon/テイオウイカ.webp",
+   "special_weapon/デコイチラシ.webp",
+   "special_weapon/トリプルトルネード.webp",
+   "special_weapon/ナイスダマ.webp",
+   "special_weapon/ホップソナー.webp",
+   "special_weapon/マルチミサイル.webp",
+   "special_weapon/メガホンレーザー5.1ch.webp"
+  ]
+ },
+ "maps": [
+  {
+   "file": "map/area/（エリア）オヒョウ海運.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）カジキ空港　その1,2.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）カジキ空港　その1.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）カジキ空港　その2.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）キンメダイ美術館.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）クサヤ温泉.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）クサヤ温泉　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）コンブトラック.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）コンブトラック　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ゴンズイ地区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ゴンズイ地区　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ザトウマーケット.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）スメーシーワールド.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）タカアシ経済特区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）タラポートショッピングパーク.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）チョウザメ造船　その1,2.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）チョウザメ造船　その1.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）チョウザメ造船　その2.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）デカライン高架下.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）デカライン高架下　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）ナメロウ金属.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ナメロウ金属　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ナンプラー遺跡.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ナンプラー遺跡　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　A3版.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　カウントストップ時.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　カウントストップ時　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　カウント進行時.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　カウント進行時　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ネギトロ炭鉱　カウント進行時（自・敵共）.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）バイガイ亭　上下層.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）バイガイ亭　上層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）バイガイ亭　下層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ヒラメが丘団地.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マサバ海峡大橋.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マテガイ放水路.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マテガイ放水路　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マヒマヒリゾート＆スパ　干潮時.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マヒマヒリゾート＆スパ　満潮時,干潮時.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/area/（エリア）マヒマヒリゾート＆スパ　満潮時.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）マンタマリア号.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ヤガラ市場.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）ユノハナ大渓谷.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）リュウグウターミナル.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/area/（エリア）海女美術大学.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）オヒョウ海運.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）カジキ空港　その１,２ .webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）カジキ空港　その１.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）カジキ空港　その２.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）キンメダイ美術館.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）クサヤ温泉.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）クサヤ温泉　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）コンブトラック.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）コンブトラック　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ゴンズイ地区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ゴンズイ地区　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ザトウマーケット.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）スメーシーワールド.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）スメーシーワールド　秒数表記あり.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）スメーシーワールド　秒数表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）タカアシ経済特区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）タラポートショッピングパーク.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）チョウザメ造船　その１,２.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）チョウザメ造船　その１.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）チョウザメ造船　その２.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）デカライン高架下.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）デカライン高架下　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）ナメロウ金属.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ナメロウ金属　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ナンプラー遺跡.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ナンプラー遺跡　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ネギトロ炭鉱.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ネギトロ炭鉱　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）バイガイ亭　上下層.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）バイガイ亭　上層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）バイガイ亭　下層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ヒラメが丘団地.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マサバ海峡大橋.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マテガイ放水路.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マテガイ放水路　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マヒマヒリゾート＆スパ　カウント60未満,経過後.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/asari/（アサリ）マヒマヒリゾート＆スパ　カウント60未満.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マヒマヒリゾート＆スパ　カウント60経過後.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）マンタマリア号.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ヤガラ市場.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）ユノハナ大渓谷.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）リュウグウターミナル.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/asari/（アサリ）海女美術大学.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）オヒョウ海運.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）カジキ空港　その1,2.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）カジキ空港　その1.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）カジキ空港　その2.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）キンメダイ美術館.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）クサヤ温泉.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）クサヤ温泉　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）コンブトラック.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）コンブトラック　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ゴンズイ地区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ゴンズイ地区　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ザトウマーケット.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）スメーシーワールド.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）スメーシーワールド　秒数表記あり.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）スメーシーワールド　秒数表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）タカアシ経済特区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）タラポートショッピングパーク.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）チョウザメ造船　カンモン突破前,後.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）チョウザメ造船　カンモン突破前.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）チョウザメ造船　カンモン突破後.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）デカライン高架下.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）デカライン高架下　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）ナメロウ金属.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ナメロウ金属　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ナンプラー遺跡.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ナンプラー遺跡　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ネギトロ炭鉱.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ネギトロ炭鉱　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）バイガイ亭　上下層.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）バイガイ亭　上層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）バイガイ亭　下層.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ヒラメが丘団地.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マサバ海峡大橋.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マテガイ放水路.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マテガイ放水路　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マヒマヒリゾート＆スパ　カンモン突破前,後.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/hoko/（ホコ）マヒマヒリゾート＆スパ　カンモン突破前.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マヒマヒリゾート＆スパ　カンモン突破後.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）マンタマリア号.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ヤガラ市場.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）ユノハナ大渓谷.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）リュウグウターミナル.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/hoko/（ホコ）海女美術大学.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）オヒョウ海運.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）カジキ空港　その1,2.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/yagura/（ヤグラ）カジキ空港　その1.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）カジキ空港　その2.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）キンメダイ美術館 その1.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）キンメダイ美術館 その2.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）キンメダイ美術館.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）クサヤ温泉.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）クサヤ温泉　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）コンブトラック.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）コンブトラック　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ゴンズイ地区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ゴンズイ地区　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ザトウマーケット.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）スメーシーワールド.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）スメーシーワールド　秒数表記あり.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）スメーシーワールド　秒数表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）タカアシ経済特区.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）タラポートショッピングパーク.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）チョウザメ造船　その１,２.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/yagura/（ヤグラ）チョウザメ造船　その１.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）チョウザメ造船　その２.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）デカライン高架下.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/yagura/（ヤグラ）デカライン高架下　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ナメロウ金属.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ナメロウ金属　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ナンプラー遺跡.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ナンプラー遺跡　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ネギトロ炭鉱.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ネギトロ炭鉱　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）バイガイ亭.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ヒラメが丘団地.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マサバ海峡大橋.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マテガイ放水路.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マテガイ放水路　水表記なし.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マヒマヒリゾート＆スパ　カウント50未満,経過後.webp",
+   "w": 4962,
+   "iw": 2400,
+   "h": 1697
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マヒマヒリゾート＆スパ　カウント50未満.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マヒマヒリゾート＆スパ　カウント50経過後.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）マンタマリア号.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ヤガラ市場.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）ユノハナ大渓谷.webp",
+   "w": 2339,
+   "iw": 2339,
+   "h": 1654
+  },
+  {
+   "file": "map/yagura/（ヤグラ）リュウグウターミナル.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  },
+  {
+   "file": "map/yagura/（ヤグラ）海女美術大学.webp",
+   "w": 3508,
+   "iw": 2400,
+   "h": 1698
+  }
+ ]
+}
