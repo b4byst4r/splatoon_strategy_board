@@ -348,9 +348,10 @@ function fresh(){
   return s;
 }
 function fillRanges(){
-  const upd = S.rv !== 2; /* 射程データ更新: メインの駒を wiki の値に置き換える（1回だけ） */
-  Object.values(S.boards).forEach(b => b.els.forEach(e => { const it = BY[e.item]; if(e.t === 'tok' && it && (!e.r || (upd && it.kind === 'main'))) e.r = it.range; }));
-  S.rv = 2;
+  const upd = (S.rv || 0) < 2; /* 射程データ更新: メインの駒を wiki の値に置き換える（1回だけ） */
+  /* 射程は手で変えられないので、決まった値（モードがあればそのどれか）以外は初期値に戻す */
+  Object.values(S.boards).forEach(b => b.els.forEach(e => { const it = BY[e.item]; if(e.t === 'tok' && it && (!e.r || (upd && it.kind === 'main') || (it.modes ? !it.modes.some(m => m.r === e.r) : e.r !== it.range))) e.r = it.range; }));
+  S.rv = 3;
 }
 
 /* ---------- view ---------- */
@@ -479,10 +480,9 @@ function renderInsp(){
     const tm = [['a','味方'],['e','敵'],['n','なし']].map(([v, l]) => `<button class="b${el.team === v ? ' on' : ''}" data-act="team" data-v="${v}">${l}</button>`).join('');
     insp.innerHTML = `<div class="ih">${miHtml(it, 1)}<div><h2>${esc(it.name)}</h2><p class="sub">${KIND[it.kind]}・${esc(it.cls)}</p></div></div>
       <h3>チーム</h3><div class="row">${tm}</div>
-      <h3>射程・効果範囲</h3><label class="chk"><input type="checkbox" id="rg"${el.range ? ' checked' : ''}> 円を表示</label>
-      <div class="row" style="flex-wrap:nowrap"><input type="range" id="rr" min="0" max="8" step="0.1" value="${el.r}" aria-label="射程"><input type="number" id="rn" min="0" max="12" step="0.1" value="${el.r}" aria-label="射程（ライン）"><span class="sub" style="margin:0;white-space:nowrap">ライン</span></div>
+      ${el.r > 0 ? `<h3>射程・効果範囲</h3><label class="chk"><input type="checkbox" id="rg"${el.range ? ' checked' : ''}> 円を表示</label>
       ${it.modes ? `<div class="row" style="margin-top:6px">${it.modes.map(m => `<button class="b${el.r === m.r ? ' on' : ''}" data-act="mode" data-v="${m.r}">${esc(m.l)} ${m.r}</button>`).join('')}</div>` : ''}
-      <p class="sub">${it.kind === 'main' && BY[el.item] && !el.item.startsWith('c:') ? `wiki のブキ射程一覧表の値（${it.range}${it.modes ? ' ほか' : ''} ライン）が初期値です。` : 'サブ・スペシャル・追加項目の初期値は目安です。'}</p>
+      <p class="sub">${it.kind === 'main' && BY[el.item] && !el.item.startsWith('c:') ? `wiki のブキ射程一覧表の値です（${it.modes ? it.modes.map(m => m.r).join(' / ') : el.r} ライン）。` : `範囲は目安です（${el.r} ライン）。`}</p>` : ''}
       <h3>メモ</h3><input type="text" id="note" maxlength="20" value="${esc(el.note)}" placeholder="例: 右高台から" style="width:100%">
       <h3>アイコン画像</h3><div class="row"><button class="b" data-act="icon">画像を選ぶ</button>${IMG.icon[el.item] && !BUND.icon.has(el.item) ? '<button class="b" data-act="rmicon">外す</button>' : ''}</div>
       <p class="sub">同じ項目の駒すべてと一覧に反映されます。</p>
@@ -502,7 +502,7 @@ function redo(){ if(!hist.r.length) return; hist.u.push(JSON.stringify(board().e
 function addTok(id, p){
   const it = BY[id]; if(!it) return;
   snap();
-  const el = {id: uid(), t:'tok', item: id, x: r1(p.x), y: r1(p.y), team: (it.kind === 'rule' || it.kind === 'mk') ? 'n' : S.set.team, range: false, r: it.range, note: ''};
+  const el = {id: uid(), t:'tok', item: id, x: r1(p.x), y: r1(p.y), team: (it.kind === 'rule' || it.kind === 'mk') ? 'n' : S.set.team, range: true, r: it.range, note: ''};
   board().els.push(el); sel = el.id; renderLayers(); renderInsp(); save();
 }
 function shift(el, dx, dy){
@@ -751,8 +751,6 @@ insp.addEventListener('input', e => {
   if(!el || !['rg', 'rr', 'rn', 'note'].includes(t.id)) return;
   if(editSnap !== el.id){ snap(); editSnap = el.id; }
   if(t.id === 'rg') el.range = t.checked;
-  if(t.id === 'rr'){ el.r = +t.value; $('#rn').value = t.value; if(!el.range){ el.range = true; $('#rg').checked = true; } }
-  if(t.id === 'rn'){ const v = Math.max(0, Math.min(12, +t.value || 0)); el.r = v; $('#rr').value = v; }
   if(t.id === 'note') el.note = t.value.slice(0, 20);
   renderLayers(); save();
 });
