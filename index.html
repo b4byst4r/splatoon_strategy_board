@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>スプラ作戦ボード</title>
-<meta name="description" content="スプラトゥーン3の作戦を立てるための戦術ボード。自分で読み込んだマップ図面（zip の図面集からルール・種類ごとに一括読み込み可）の上に、メイン・サブ・スペシャルウェポンやルールオブジェクトのアイコンを置き、矢印や手書きの線、射程円、範囲を描き込める。ガチエリア、ガチヤグラ、ガチホコ、ガチアサリに対応した、戦術プランナーやストラテジーボードと呼ばれる種類のツール。">
+<meta name="description" content="スプラトゥーン3の作戦を立てるための戦術ボード。ルール・種類ごとのマップ図面の上に、メイン・サブ・スペシャルウェポンやルールオブジェクトのアイコンを置き、矢印や手書きの線、射程円、範囲を描き込める。ガチエリア、ガチヤグラ、ガチホコ、ガチアサリに対応した、戦術プランナーやストラテジーボードと呼ばれる種類のツール。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
@@ -49,6 +49,7 @@ header select{font-size:16px;height:40px;border-radius:10px;border:0;padding:0 1
 .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .mi{flex:none;width:32px;height:32px;display:grid;place-items:center;background:#fff;color:#15141a;border:3px solid var(--team);font-size:10px;font-weight:700;line-height:1;overflow:hidden;letter-spacing:-.05em;white-space:nowrap}
 .mi:has(img){background:#2b2935;border-width:2px;padding:2px}
+.credit{font-size:12px;margin-top:6px}.credit a{color:inherit;text-decoration:underline}
 .mi img{width:100%;height:100%;object-fit:contain;pointer-events:none}
 .k-main{border-radius:50%}
 .k-sub{border-radius:9px}
@@ -240,6 +241,13 @@ header select{width:100%;max-width:none}
     <textarea id="bk" placeholder="書き出した内容をここに貼り付けて「貼り付けた内容を読み込む」"></textarea>
     <button class="b" id="imp">貼り付けた内容を読み込む</button>
     <p id="bkRes" style="margin-top:8px"></p>
+  </section>
+  <section>
+    <h3>クレジット</h3>
+    <p class="credit">非公式のファンメイドツールです。任天堂株式会社とは関係ありません。「スプラトゥーン」および作中のブキ・ステージ等の名称・画像の権利は任天堂株式会社に帰属します。</p>
+    <p class="credit">図面: <a href="https://note.com/sunfish3/n/nc3424446269f" target="_blank" rel="noopener">Sunfish(まんぼう)</a> 作、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>（縮小・形式変換あり）</p>
+    <p class="credit">メインの射程: <a href="https://wikiwiki.jp/splatoon3mix/%E3%83%96%E3%82%AD/%E3%83%96%E3%82%AD%E6%80%A7%E8%83%BD" target="_blank" rel="noopener">スプラトゥーン3 wiki ブキ射程一覧表</a>（ver.10.1.0）</p>
+    <p class="credit"><a href="https://github.com/b4byst4r/splatoon_strategy_board" target="_blank" rel="noopener">ソースコード（GitHub, MIT ライセンス）</a></p>
   </section>
 </dialog>
 
@@ -448,7 +456,7 @@ function renderInsp(){
     const mi = minfo(), u = IMG.map[mapImgKey()], n =board().els.filter(e => e.t === 'tok').length;
     const rn = RULES.find(r => r[0] === S.set.rule)[1];
     insp.innerHTML = `<h2>${esc(S.set.map)}</h2><p class="sub">${rn}・駒 ${n} 個・線や範囲 ${board().els.length - n} 個${S.sample && key() === MAPS[0] + '|area' ? '<br>最初に入っているのはサンプル配置です。' : ''}</p>
-      <h3>図面</h3>${u ? `<img class="thumb" src="${esc(u)}" alt="">` : '<p class="sub" style="margin-bottom:8px">まだ読み込まれていません。ゲームのマップ画面のスクリーンショットなどを使えます。</p>'}
+      <h3>図面</h3>${u ? `<img class="thumb" src="${esc(u)}" alt="">${BUND.map.has(mapImgKey()) ? `<p class="sub credit">図面: <a href="https://note.com/sunfish3/n/nc3424446269f" target="_blank" rel="noopener">Sunfish(まんぼう)</a> 作、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a>（縮小・形式変換あり）</p>` : ''}` : '<p class="sub" style="margin-bottom:8px">まだ読み込まれていません。ゲームのマップ画面のスクリーンショットなどを使えます。</p>'}
       <div class="row"><button class="b${u ? '' : ' pri'}" data-act="bulkmap">図面集をまとめて読み込む</button><button class="b" data-act="loadmap">${u ? 'この図面を差し替え' : 'この1枚だけ読み込む'}</button>${u && !BUND.map.has(mapImgKey()) ? '<button class="b" data-act="rmmap">外す</button>' : ''}</div>
       <p class="sub">zip のままでも選べます。ファイル名の（エリア）などからルールを、マップ名のあとの「水表記なし」などから図面の種類を判定します。</p>
       <h3>射程スケール</h3><p class="sub" style="margin:0 0 4px">左下の白い目盛り（試し撃ちライン0〜7）を図面に印刷された射程目盛りに合わせると、射程円の大きさが図面と揃います。図面集から読み込んだ図面は自動で合わせてあります。</p>
