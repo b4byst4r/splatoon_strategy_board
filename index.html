@@ -42,6 +42,11 @@ header select{font-size:16px;height:40px;border-radius:10px;border:0;padding:0 1
 .srch{margin:8px 12px 4px;height:40px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);padding:0 12px;font-size:16px}
 .list{overflow:auto;flex:1;padding:0 8px 16px}
 .list h3{font-size:12px;color:var(--mut);margin:12px 6px 4px;font-weight:700}
+.fold{display:flex;align-items:center;gap:6px;width:100%;margin:8px 0 2px;padding:7px 8px;border:0;border-radius:8px;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;cursor:pointer;text-align:left}
+.fold:hover{background:color-mix(in srgb,var(--pk) 12%,var(--bg))}
+.fold .chev{display:inline-block;width:12px;transition:transform .15s;color:var(--mut)}
+.fold[aria-expanded=false] .chev{transform:rotate(-90deg)}
+.fold .cnt{margin-left:auto;font-size:11px;font-weight:400;color:var(--mut)}
 .pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
 .pi{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 6px;border-radius:10px;border:1px solid transparent;background:transparent;text-align:left;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;font-size:13px;line-height:1.2}
 .pi:hover{background:var(--bg);border-color:var(--ln)}
@@ -446,7 +451,12 @@ function renderPal(){
   const q = normq($('#srch').value);
   const items = ALL.filter(i => i.tab === tab && (i.kind !== 'rule' || i.rules.includes(S.set.rule)) && (!q || normq(i.name + i.short).includes(q)));
   const g = {}; items.forEach(i => (g[i.cls] ||= []).push(i));
-  list.innerHTML = Object.entries(g).map(([c, a]) => `<h3>${esc(c)}</h3><div class="pg">${a.map(piHtml).join('')}</div>`).join('') || '<p class="empty">見つかりません。「設定と素材」から追加もできます。</p>';
+  const fold = new Set(S.set.fold || []);
+  list.innerHTML = Object.entries(g).map(([c, a]) => {
+    if(tab !== 'main') return `<h3>${esc(c)}</h3><div class="pg">${a.map(piHtml).join('')}</div>`;
+    const open = !!q || !fold.has(c); /* 絞り込み中は全部開く */
+    return `<button class="fold" data-fold="${esc(c)}" aria-expanded="${open}"><span class="chev">▾</span>${esc(c)}<span class="cnt">${a.length}</span></button>${open ? `<div class="pg">${a.map(piHtml).join('')}</div>` : ''}`;
+  }).join('') || '<p class="empty">見つかりません。「設定と素材」から追加もできます。</p>';
 }
 function miHtml(it, big){ const u = IMG.icon[it.id]; return `<span class="mi k-${it.kind}"${big ? '' : ''}>${u ? `<img src="${esc(u)}" alt="">` : esc(it.short)}</span>`; }
 function renderInsp(){
@@ -691,6 +701,10 @@ const ro = new ResizeObserver(() => { if(!userMoved) fit(); });
 ro.observe(svg);
 
 /* ---------- palette drag ---------- */
+list.addEventListener('click', e => {
+  const b = e.target.closest('[data-fold]'); if(!b || normq($('#srch').value)) return;
+  const f = new Set(S.set.fold || []), c = b.dataset.fold; f.has(c) ? f.delete(c) : f.add(c); S.set.fold = [...f]; renderPal(); save();
+});
 list.addEventListener('pointerdown', e => {
   const b = e.target.closest('.pi'); if(!b || e.button > 0) return;
   gd = {id: b.dataset.id, sx: e.clientX, sy: e.clientY, g: null, pid: e.pointerId, src: b};
